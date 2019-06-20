@@ -29,5 +29,11 @@
 
 Decision: Use Pure React Web to write the app. Use taro with WebView to build on different platforms.
 
+# Reference
 
+* https://ja.wikipedia.org/wiki/%E6%97%A5%E6%9C%AC%E8%AA%9E%E6%95%99%E8%82%B2
+* https://ja.wikipedia.org/wiki/%E5%AD%A6%E6%A0%A1%E6%96%87%E6%B3%95
+* http://ezproxy.lib.hit-u.ac.jp/rs/bitstream/10086/25453/1/jle0000100010.pdf
+* https://en.wikipedia.org/wiki/Romanization_of_Japanese
+* https://en.wikipedia.org/wiki/Hepburn_romanization
 
