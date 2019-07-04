@@ -1,3 +1,5 @@
+https://japanknowledge.com/contents/kadokawakogo/hanrei06.html
+
 # 06/20/2019
 
 ## Feature
